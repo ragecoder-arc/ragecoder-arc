@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img">
+<defs>
+  <filter id="doomGlow" x="-35%" y="-35%" width="170%" height="170%">
+    <feGaussianBlur stdDeviation="2.2" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+    <feGaussianBlur stdDeviation="1.4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#2ed573" stop-opacity="0"/>
+    <stop offset="25%" stop-color="#2ed573" stop-opacity="0.75"/>
+    <stop offset="50%" stop-color="#7bed9f" stop-opacity="1"/>
+    <stop offset="75%" stop-color="#2ed573" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#2ed573" stop-opacity="0"/>
+  </linearGradient>
+  
+</defs>
+<style>
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Inter', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.75); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-8px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes riseIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  @keyframes shimmer {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 1; }
+  }
+  @keyframes dotPulse {
+    0%, 100% { r: 3.4; opacity: 0.85; }
+    50% { r: 4.3; opacity: 1; }
+  }
+  
+</style>
+<rect x="0.75" y="0.75" width="898.5" height="60.5" rx="12" fill="#0b110e" stroke="#1d382a" stroke-width="1.2"/>
+<rect x="24" y="0.5" width="852" height="1.6" fill="url(#accentBar)" opacity="0.85"/>
+<rect x="24" y="16" width="9" height="9" rx="1.8" fill="#2ed573" style="animation: pulse 2.4s ease-in-out infinite"/><text x="40" y="24.5" class="mono" font-size="12" font-weight="700" fill="#e7f6ed">git push origin main</text><text x="40" y="43.5" class="mono" font-size="10.8" fill="#7ba08b">Writing objects: 100% (7/7), done.</text><rect x="318" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#105535" style="animation: fadeIn 0.22s ease 0.150s backwards"/><rect x="329" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#188250" style="animation: fadeIn 0.22s ease 0.195s backwards"/><rect x="340" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#25b86e" style="animation: fadeIn 0.22s ease 0.240s backwards"/><rect x="351" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#4de692" style="animation: fadeIn 0.22s ease 0.285s backwards"/><rect x="362" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#105535" style="animation: fadeIn 0.22s ease 0.330s backwards"/><rect x="373" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#188250" style="animation: fadeIn 0.22s ease 0.375s backwards"/><rect x="384" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#25b86e" style="animation: fadeIn 0.22s ease 0.420s backwards"/><rect x="395" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#4de692" style="animation: fadeIn 0.22s ease 0.465s backwards"/><rect x="406" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#105535" style="animation: fadeIn 0.22s ease 0.510s backwards"/><rect x="417" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#188250" style="animation: fadeIn 0.22s ease 0.555s backwards"/><rect x="428" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#25b86e" style="animation: fadeIn 0.22s ease 0.600s backwards"/><rect x="439" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#4de692" style="animation: fadeIn 0.22s ease 0.645s backwards"/><rect x="450" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#105535" style="animation: fadeIn 0.22s ease 0.690s backwards"/><rect x="461" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#188250" style="animation: fadeIn 0.22s ease 0.735s backwards"/><rect x="472" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#25b86e" style="animation: fadeIn 0.22s ease 0.780s backwards"/><rect x="483" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#4de692" style="animation: fadeIn 0.22s ease 0.825s backwards"/><rect x="494" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#105535" style="animation: fadeIn 0.22s ease 0.870s backwards"/><rect x="505" y="35.5" width="8.5" height="8.5" rx="1.6" fill="#188250" style="animation: fadeIn 0.22s ease 0.915s backwards"/><text x="876" y="36" text-anchor="end" class="mono" font-size="11" fill="#7bed9f">Everything up-to-date.</text></svg>

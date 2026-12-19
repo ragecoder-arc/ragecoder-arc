@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="266" viewBox="0 0 900 266" role="img">
+<defs>
+  <filter id="doomGlow" x="-35%" y="-35%" width="170%" height="170%">
+    <feGaussianBlur stdDeviation="2.2" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+    <feGaussianBlur stdDeviation="1.4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#137a45" stop-opacity="0"/>
+    <stop offset="25%" stop-color="#137a45" stop-opacity="0.75"/>
+    <stop offset="50%" stop-color="#0a522d" stop-opacity="1"/>
+    <stop offset="75%" stop-color="#137a45" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#137a45" stop-opacity="0"/>
+  </linearGradient>
+  
+</defs>
+<style>
+  .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sans { font-family: 'Inter', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.75); }
+    70% { opacity: 1; transform: scale(1.06); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-8px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes riseIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  @keyframes shimmer {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 1; }
+  }
+  @keyframes dotPulse {
+    0%, 100% { r: 3.4; opacity: 0.85; }
+    50% { r: 4.3; opacity: 1; }
+  }
+  
+</style>
+<rect x="0.75" y="0.75" width="898.5" height="264.5" rx="12" fill="#f7fbf8" stroke="#c5ddd0" stroke-width="1.2"/>
+<rect x="24" y="0.5" width="852" height="1.6" fill="url(#accentBar)" opacity="0.85"/>
+<rect x="24" y="20" width="11" height="11" rx="2" fill="#137a45" style="animation: pulse 2.8s ease-in-out infinite"/><text x="42" y="30.5" class="mono" font-size="14" font-weight="700" fill="#0d2016">projects</text><text x="124.8" y="30.5" class="mono" font-size="11.5" fill="#426351">gh repo list --pinned</text><text x="876" y="31" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#0a522d">4 featured</text><line x1="24" y1="42" x2="876" y2="42" stroke="#d5e7dd" stroke-width="1"/><g style="animation: riseIn 0.4s ease 0.12s backwards"><rect x="24" y="60" width="418" height="90" rx="9" fill="#eff6f2" stroke="#c5ddd0" stroke-width="1"/><rect x="24" y="74" width="2.8" height="62" rx="1.4" fill="#137a45" opacity="0.85"/><text x="40" y="84" class="mono" font-size="13" font-weight="700" fill="#0a522d">redroot</text><rect x="380" y="70" width="48" height="17" rx="8.5" fill="#e3f4ea" stroke="#9ed0b4" stroke-width="0.9"/><text x="404" y="81.8" text-anchor="middle" class="mono" font-size="9.2" fill="#0d5c33">Public</text><text x="40" y="102" class="mono" font-size="10.8" fill="#426351">Autonomous Terminal AI Agent for Ethical Hackers, Bug</text><text x="40" y="117" class="mono" font-size="10.8" fill="#426351">Hunters &amp; Developers</text><circle cx="44" cy="134" r="3.8" fill="#137a45"/><text x="53" y="137.5" class="mono" font-size="10" fill="#6e8e7c">Python  ·  AI  ·  Security  ·  CLI</text></g><g style="animation: riseIn 0.4s ease 0.22s backwards"><rect x="458" y="60" width="418" height="90" rx="9" fill="#eff6f2" stroke="#c5ddd0" stroke-width="1"/><rect x="458" y="74" width="2.8" height="62" rx="1.4" fill="#137a45" opacity="0.85"/><text x="474" y="84" class="mono" font-size="13" font-weight="700" fill="#0a522d">arp_spoofer</text><rect x="814" y="70" width="48" height="17" rx="8.5" fill="#e3f4ea" stroke="#9ed0b4" stroke-width="0.9"/><text x="838" y="81.8" text-anchor="middle" class="mono" font-size="9.2" fill="#0d5c33">Public</text><text x="474" y="102" class="mono" font-size="10.8" fill="#426351">ARP Spoofer using Scapy</text><circle cx="478" cy="134" r="3.8" fill="#137a45"/><text x="487" y="137.5" class="mono" font-size="10" fill="#6e8e7c">Python  ·  Scapy  ·  Networking</text></g><g style="animation: riseIn 0.4s ease 0.32s backwards"><rect x="24" y="164" width="418" height="90" rx="9" fill="#eff6f2" stroke="#c5ddd0" stroke-width="1"/><rect x="24" y="178" width="2.8" height="62" rx="1.4" fill="#137a45" opacity="0.85"/><text x="40" y="188" class="mono" font-size="13" font-weight="700" fill="#0a522d">arp_network_scanner</text><rect x="380" y="174" width="48" height="17" rx="8.5" fill="#e3f4ea" stroke="#9ed0b4" stroke-width="0.9"/><text x="404" y="185.8" text-anchor="middle" class="mono" font-size="9.2" fill="#0d5c33">Public</text><text x="40" y="206" class="mono" font-size="10.8" fill="#426351">ARP Network Scanner using Scapy</text><circle cx="44" cy="238" r="3.8" fill="#137a45"/><text x="53" y="241.5" class="mono" font-size="10" fill="#6e8e7c">Python  ·  Scapy  ·  Recon</text></g><g style="animation: riseIn 0.4s ease 0.42s backwards"><rect x="458" y="164" width="418" height="90" rx="9" fill="#eff6f2" stroke="#c5ddd0" stroke-width="1"/><rect x="458" y="178" width="2.8" height="62" rx="1.4" fill="#137a45" opacity="0.85"/><text x="474" y="188" class="mono" font-size="13" font-weight="700" fill="#0a522d">mac_changer_algorithm</text><rect x="814" y="174" width="48" height="17" rx="8.5" fill="#e3f4ea" stroke="#9ed0b4" stroke-width="0.9"/><text x="838" y="185.8" text-anchor="middle" class="mono" font-size="9.2" fill="#0d5c33">Public</text><text x="474" y="206" class="mono" font-size="10.8" fill="#426351">MAC Address Changer Tool in Python</text><circle cx="478" cy="238" r="3.8" fill="#137a45"/><text x="487" y="241.5" class="mono" font-size="10" fill="#6e8e7c">Python  ·  Linux  ·  CLI</text></g></svg>
